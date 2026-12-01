@@ -1,0 +1,37 @@
+{
+    "version": "1.0.12",
+    "description": "A shared desktop workspace for your team and its coding agents.",
+    "homepage": "https://joxo.ai",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://joxo.ai/terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/JoxoAI/joxo/releases/download/desktop-v1.0.12/Joxo_1.0.12_x64-setup.exe#/dl.7z",
+            "hash": "d17930f601ae825c2f019e49bd45aefcfeaaf5007f8e02af7ee77def8a3268bf"
+        }
+    },
+    "pre_install": [
+        "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir '$TEMP'), (Join-Path $dir 'uninstall.exe') -Force -Recurse -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "joxo-desktop.exe",
+            "Joxo (Scoop)"
+        ]
+    ],
+    "notes": "Joxo requires Microsoft Edge WebView2 Runtime. Open Joxo (Scoop) from the Start menu.",
+    "checkver": {
+        "url": "https://api.github.com/repos/JoxoAI/joxo/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "^desktop-v([0-9]+\\.[0-9]+\\.[0-9]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/JoxoAI/joxo/releases/download/desktop-v$version/Joxo_$version_x64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}
