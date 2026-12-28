@@ -1,5 +1,5 @@
 {
-    "version": "1.0.32",
+    "version": "1.0.36",
     "description": "A shared desktop workspace for your team and its coding agents.",
     "homepage": "https://joxo.ai",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JoxoAI/joxo/releases/download/desktop-v1.0.32/Joxo_1.0.32_x64-setup.exe#/dl.7z",
-            "hash": "b4daa0ab64b4a0bab323e21aa7f0d96e1d79e4d648866ff14a3ad555a4ec3c9b"
+            "url": "https://github.com/JoxoAI/joxo/releases/download/desktop-v1.0.36/Joxo_1.0.36_x64-setup.exe#/dl.7z",
+            "hash": "029565d29e468bb77770390a6917262848e225ae174379f881e860012de71084"
         }
     },
     "pre_install": [
